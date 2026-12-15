@@ -313,3 +313,9 @@ body.pv-lock-menu{overflow:hidden}
 .pd-hint{top:calc(var(--cy,47%) + var(--bhp,480px) / 2 + 14px);animation-name:pd-hint-in}
 .pd-orbit--3d ~ .pd-cue{display:none}
 @media (max-width:767px){.pd-hint{top:calc(var(--cy,36%) + var(--bhp,320px) / 2 + 6px)}}
+/* music button on the 1926 / Velour stage */
+.pd-sound{position:absolute;top:96px;inset-inline-end:clamp(16px,3vw,40px);z-index:45;display:inline-flex;align-items:center;gap:8px;height:38px;padding-inline:12px 14px;border-radius:999px;border:1px solid rgb(255 255 255 / .22);background:rgb(15 11 8 / .5);color:#f3e6cc;font:inherit;font-size:12px;cursor:pointer;transition:border-color .3s,background-color .3s}
+.pd-sound:hover{border-color:color-mix(in srgb,var(--acc) 80%,#fff)}
+.pd-sound.is-on span{opacity:.75}
+.pd-sound audio{display:none}
+@media (max-width:767px){.pd-sound{top:76px;height:34px}.pd-sound span{display:none}.pd-sound{padding:0 9px}}
